@@ -307,6 +307,9 @@ The dumps have been generated with [Swiss Micros](http://www.swissmicros.com/) (
 1. http://www.klabs.org/history/apollo_11_alarms/eyles_2004/eyles_2004.htm
 1. http://spaceref.com/missions-and-programs/nasa/apollo/apollo-lunar-landing-mission-symposium/apollo-lunar-module-landing-strategy.html
 
+## Other links
+1. https://www.hpmuseum.org/software/41td/orbit.htm
+
 ## Another simulation (data only)
 Very interesting pages, might prove my implementation is a joke, anyway, here you are... I didn't compare the results (yet).
 
